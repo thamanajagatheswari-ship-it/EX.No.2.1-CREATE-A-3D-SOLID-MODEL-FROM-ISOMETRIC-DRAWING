@@ -18,18 +18,20 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.Select Front View
 
 4.Draw a rectangle using a two point rectangle with a measure of base 100mm and height 50mm.
-<img width="1565" height="692" alt="Screenshot 2026-12-02 131932" src="https://github.com/user-attachments/assets/6bc0f405-27fc-4c6a-a711-0d7f53e567d1" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 111058" src="https://github.com/user-attachments/assets/9cc9fdef-a3f3-4902-b9eb-9427bb02cb6b" />
+
 5.Extrude the rectangle by giving finish sketch then extrude it with a distance of 30mm.
 
 6.choose the create sketch and sellect front view Draw the circle in the middle of the rectangle of the diameter 50.
 
 7.Extrude that to with the distance of 20mm.
 
-<img width="1073" height="750" alt="Screenshot 2026-12-02 132004" src="https://github.com/user-attachments/assets/9da489a3-ae61-4f5a-8a1e-f4fc7b5ea295" />
-
-<img width="437" height="466" alt="Screenshot 2026-12-02 132038" src="https://github.com/user-attachments/assets/a99139e2-ba6f-47d4-8a71-d751e3e5f71a" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 111244" src="https://github.com/user-attachments/assets/0a16da7f-af14-4a49-8737-11885cdcdb12" />
 
 8.choose create sketch, select the top view
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 111326" src="https://github.com/user-attachments/assets/44844d62-244d-41b4-92fc-b4145e3862d0" />
 
 9.Draw a circle in the right comer of rectangle of diameter 20mm and square of 10mm.
 
@@ -37,7 +39,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 11.Select home view and choose sollid modify chamfer the center rectangle by 45degree.
 
-<img width="907" height="772" alt="Screenshot 2026-12-02 132101" src="https://github.com/user-attachments/assets/db6493d7-ea64-41a1-97f6-198a0f95df30" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-04 111350" src="https://github.com/user-attachments/assets/1e4e64f2-488d-4c6c-ae41-a8042df6774b" />
 
 
 ## INPUT
